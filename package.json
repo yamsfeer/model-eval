@@ -1,0 +1,31 @@
+{
+  "name": "model-eval",
+  "version": "1.0.0",
+  "description": "AI 模型能力自动化评估框架 - 19 维度测试 + 雷达图对比",
+  "main": "dist/cli.js",
+  "bin": {
+    "model-eval": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "dev": "ts-node src/cli.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.2.109",
+    "chalk": "^5.3.0",
+    "commander": "^12.0.0",
+    "dotenv": "^16.4.0",
+    "open": "^11.0.0",
+    "openai": "^4.60.0",
+    "ora": "^7.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.4.0"
+  }
+}
